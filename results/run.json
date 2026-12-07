@@ -1,0 +1,38 @@
+{
+  "env": {
+    "lead_time": 3,
+    "horizon": 104,
+    "demand_prob": 0.55,
+    "demand_mean_size": 6.0,
+    "demand_cv": 0.6,
+    "holding_cost": 1.0,
+    "lost_sale_cost": 12.0,
+    "order_cost": 15.0,
+    "unit_cost": 0.0,
+    "max_stock": 120,
+    "order_menu": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      40
+    ],
+    "initial_stock": 15
+  },
+  "dqn_steps": 250000,
+  "ppo_steps": 500000,
+  "test_episodes": 300,
+  "timings_s": {
+    "ss_tuning_s": 91.35475206375122,
+    "dqn_train_s": 433.90636563301086,
+    "ppo_train_s": 126.43845987319946
+  },
+  "paired_dqn_vs_ss": {
+    "dqn_minus_ss_mean": 27.166666666666668,
+    "ci95": 14.269224980093199,
+    "dqn_better_share": 0.44333333333333336
+  }
+}

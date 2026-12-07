@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "inventory-rl"
+version = "0.1.0"
+description = "Inventory replenishment with reinforcement learning: a Gymnasium lost-sales environment, DQN written from scratch in PyTorch, PPO, and a tuned (s, S) baseline"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Saminda Madhusanka" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "gymnasium>=1.0",
+    "torch>=2.2",
+    "stable-baselines3>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/inventory_rl"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
