@@ -1,5 +1,7 @@
 # Inventory RL: DQN from Scratch vs PPO vs (s, S)
 
+[![CI](https://github.com/Saminda44/inventory-rl/actions/workflows/ci.yml/badge.svg)](https://github.com/Saminda44/inventory-rl/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Part of Spare Parts AI](https://img.shields.io/badge/portfolio-Spare%20Parts%20AI-17314f)](https://github.com/Saminda44/spare-parts-ai)
+
 Can a reinforcement learning agent learn when and how much spare-parts stock to order,
 and how does it compare with the rule planners actually use?
 
